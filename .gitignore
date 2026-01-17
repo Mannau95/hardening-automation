@@ -1,0 +1,490 @@
+# =================================
+# Hardening Automation Git Ignore
+# =================================
+
+# ================================
+# Système d'exploitation
+# ================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ================================
+# IDE et Éditeurs
+# ================================
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+.session
+.netrwhist
+
+# ================================
+# Python
+# ================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# ================================
+# Projet Hardening Automation
+# ================================
+# Rapports générés (à ignorer mais garder un exemple)
+reports/*
+!reports/example_report.html
+!reports/example_report.json
+!reports/README.md
+
+# Sauvegardes (toujours ignorer)
+backups/*
+
+# Logs (toujours ignorer)
+logs/*
+!logs/.gitkeep
+
+# Fichiers temporaires
+*.tmp
+*.temp
+.tmp/
+temp/
+
+# Fichiers de cache
+.cache/
+
+# Fichiers de verrouillage
+*.lock
+
+# Fichiers de données sensibles
+# NOTE: Ne jamais commiter de données sensibles!
+*.key
+*.pem
+*.cert
+*.crt
+*.p12
+*.pfx
+secrets.yaml
+secrets.json
+.env
+.env.local
+.env.*.local
+
+# Fichiers de configuration locale
+config/local_*
+config/*.local.yaml
+config/*.local.json
+config/private_*
+
+# Fichiers de tests temporaires
+tests/temp_*
+tests/output/
+
+# Snapshots système (peuvent être volumineux)
+*.snapshot
+*.tar.gz
+*.tar.bz2
+*.zip
+
+# ================================
+# Windows
+# ================================
+# Windows thumbnail cache files
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+
+# Dossier de fichiers compressés
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Windows Installer files
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Windows shortcuts
+*.lnk
+
+# ================================
+# macOS
+# ================================
+# Général
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Fichiers de récupération d'icônes
+Icon?
+
+# Fichiers temporaires
+.Spotlight-V100
+.Trashes
+
+# Fichiers cachés volumineux
+*.swp
+*.swo
+*~
+
+# ================================
+# Linux
+# ================================
+# Fichiers temporaires
+*~
+.*.swp
+.*.swo
+
+# Fichiers de sauvegarde système
+.bash_history
+.zsh_history
+
+# Fichiers core dump
+core
+core.*
+*.core
+
+# ================================
+# Virtualisation
+# ================================
+# Vagrant
+.vagrant/
+
+# Docker
+docker-compose.override.yml
+
+# Kubernetes
+kubeconfig
+*.kubeconfig
+
+# ================================
+# Cloud
+# ================================
+# AWS
+.aws/
+
+# Azure
+.azure/
+
+# Google Cloud
+.gcloud/
+
+# ================================
+# Autres
+# ================================
+# Fichiers de projet JetBrains
+*.iws
+
+# Fichiers Unity
+*.unityproj
+
+# Fichiers MATLAB
+*.mat
+
+# Fichiers LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Fichiers Sublime Text
+*.sublime-*
+
+# Fichiers Visual Studio Code
+.history/
+
+# Fichiers Notepad++
+*.sess
+
+# Fichiers Eclipse
+.project
+.classpath
+.settings/
+
+# Fichiers NetBeans
+nbproject/
+
+# Fichiers Kate
+.kate-swp
+
+# Fichiers Emacs
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Fichiers Org-mode
+.org-id-locations
+*_archive
+
+# Fichiers flymake
+*_flymake.*
+
+# Fichiers erlang
+*.beam
+
+# Fichiers Elixir
+_build/
+deps/
+*.ez
+
+# Fichiers Scala
+*.class
+*.log
+
+# Fichiers sbt
+.cache
+.history
+.lib/
+dist/*
+target/
+lib_managed/
+src_managed/
+project/boot/
+project/plugins/project/
+
+# ================================
+# Fichiers de configuration
+# ================================
+# Garder les exemples mais ignorer les personnalisations
+config/cis_benchmarks.yaml.example
+config/custom_rules.json.example
+!config/cis_benchmarks.yaml.example
+!config/custom_rules.json.example
+
+# ================================
+# Fichiers personnalisés du projet
+# ================================
+# Garder un fichier vide pour maintenir la structure
+!reports/.gitkeep
+!backups/.gitkeep
+!logs/.gitkeep
+
+# Exceptions spécifiques (ne jamais ignorer)
+!.gitignore
+!README.md
+!LICENSE
+!requirements.txt
+!setup.py
+!hardening.py
+!modules/
+!tests/
+!config/example*
+
+# ================================
+# Fichiers de déploiement
+# ================================
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Kubernetes
+*.yaml
+*.yml
+charts/
+manifests/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform.tfstate.lock.info
+
+# Ansible
+*.retry
+
+# ================================
+# Documentation générée
+# ================================
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# ================================
+# Paquets
+# ================================
+*.whl
+*.tar.gz
+
+# ================================
+# Sécurité
+# ================================
+# NE JAMAIS COMMITER
+*.pem
+*.key
+*.crt
+*.csr
+id_rsa
+id_dsa
+*.pub
+authorized_keys
+known_hosts
+.vault_pass
+ansible_vault_password
