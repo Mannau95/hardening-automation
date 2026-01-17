@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapport Hardening - DESKTOP-KKBO7DI</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .header .subtitle {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        .content {
+            padding: 30px;
+        }
+        .section {
+            margin-bottom: 30px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            border-left: 4px solid;
+        }
+        .section.vuln { border-left-color: #FF9800; }
+        .section.action { border-left-color: #4CAF50; }
+        .section.info { border-left-color: #2196F3; }
+        h2 {
+            color: #444;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eee;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        .stat-card.vuln { border-top: 4px solid #FF9800; }
+        .stat-card.action { border-top: 4px solid #4CAF50; }
+        .stat-card.warn { border-top: 4px solid #FFC107; }
+        .stat-card.error { border-top: 4px solid #F44336; }
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            padding: 12px 15px;
+            margin: 8px 0;
+            background: white;
+            border-radius: 6px;
+            border-left: 3px solid;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .vuln-item { border-left-color: #FF9800; }
+        .action-item { border-left-color: #4CAF50; }
+        .system-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .info-item {
+            background: white;
+            padding: 15px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #f1f1f1;
+            color: #666;
+            font-size: 0.9em;
+            border-top: 1px solid #ddd;
+        }
+        @media (max-width: 768px) {
+            .content { padding: 15px; }
+            .header h1 { font-size: 2em; }
+            .stats { grid-template-columns: 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🛡️ Rapport de Hardening</h1>
+            <div class="subtitle">Généré automatiquement - 2026-01-17T22:47:39.506039</div>
+        </div>
+        
+        <div class="content">
+            <div class="stats">
+                <div class="stat-card vuln">
+                    <div class="stat-number">4</div>
+                    <div>Vulnérabilités</div>
+                </div>
+                <div class="stat-card action">
+                    <div class="stat-number">0</div>
+                    <div>Actions</div>
+                </div>
+                <div class="stat-card warn">
+                    <div class="stat-number">0</div>
+                    <div>Avertissements</div>
+                </div>
+                <div class="stat-card error">
+                    <div class="stat-number">0</div>
+                    <div>Erreurs</div>
+                </div>
+            </div>
+            
+            <div class="system-info">
+                <div class="info-item">
+                    <strong>🖥️ Système:</strong><br>
+                    Windows 10
+                </div>
+                <div class="info-item">
+                    <strong>🏷️ Hôte:</strong><br>
+                    DESKTOP-KKBO7DI
+                </div>
+                <div class="info-item">
+                    <strong>🐍 Python:</strong><br>
+                    3.11.9
+                </div>
+                <div class="info-item">
+                    <strong>🔧 Mode:</strong><br>
+                    simulation
+                </div>
+            </div>
+            
+            <div class="section vuln">
+                <h2>⚠️ Vulnérabilités Détectées (4)</h2>
+                <ul><li class="vuln-item">⚠️ Windows: Script conçu pour Linux - Mode simulation</li>
+<li class="vuln-item">⚠️ Windows: Recommandation - Utiliser Windows Defender</li>
+<li class="vuln-item">⚠️ Windows: Vérifier les mises à jour régulièrement</li>
+<li class="vuln-item">⚠️ Windows: Activer le firewall Windows</li>
+</ul>
+            </div>
+            
+            <div class="section action">
+                <h2>✅ Actions Réalisées (0)</h2>
+                <p style="padding: 20px; text-align: center;">Aucune action réalisée</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Généré par Hardening Automation Script • 17/01/2026 22:47:39</p>
+            <p>Dossier des rapports: C:\Users\Mannau\Hardening-Automation\reports</p>
+        </div>
+    </div>
+</body>
+</html>

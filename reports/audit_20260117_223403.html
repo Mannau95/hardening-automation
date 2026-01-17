@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapport Hardening - DESKTOP-KKBO7DI</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #4CAF50;
+        }
+        h1 {
+            color: #333;
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .subtitle {
+            color: #666;
+            font-size: 1.1em;
+        }
+        .card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid;
+        }
+        .card.success { border-left-color: #4CAF50; }
+        .card.warning { border-left-color: #FF9800; }
+        .card.error { border-left-color: #F44336; }
+        .card.info { border-left-color: #2196F3; }
+        .stat {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        .stat-item {
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+            min-width: 150px;
+            margin: 10px;
+        }
+        .stat-vuln { background: #FFF3E0; }
+        .stat-action { background: #E8F5E9; }
+        .stat-warn { background: #FFF3E0; }
+        .stat-error { background: #FFEBEE; }
+        .vuln-item, .action-item {
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 5px;
+            background: white;
+        }
+        .vuln-item { border-left: 3px solid #FF9800; }
+        .action-item { border-left: 3px solid #4CAF50; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+        .timestamp {
+            text-align: center;
+            color: #777;
+            margin-top: 30px;
+            font-size: 0.9em;
+        }
+        .system-info {
+            background: #E3F2FD;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        @media (max-width: 768px) {
+            .container { padding: 15px; }
+            .stat-item { min-width: 120px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🛡️ Rapport de Hardening Système</h1>
+            <div class="subtitle">Généré automatiquement par Hardening Automation Script</div>
+        </div>
+        
+        <div class="system-info">
+            <h2>📋 Informations Système</h2>
+            <p><strong>🖥️ Système:</strong> Windows 10</p>
+            <p><strong>🏷️ Hôte:</strong> DESKTOP-KKBO7DI</p>
+            <p><strong>📅 Date:</strong> 2026-01-17T22:34:02.985800</p>
+            <p><strong>🔧 Plateforme:</strong> Windows-10-10.0.19045-SP0</p>
+        </div>
+        
+        <div class="stat">
+            <div class="stat-item stat-vuln">
+                <div style="font-size: 2em; color: #FF9800;">4</div>
+                <div>Vulnérabilités</div>
+            </div>
+            <div class="stat-item stat-action">
+                <div style="font-size: 2em; color: #4CAF50;">3</div>
+                <div>Actions</div>
+            </div>
+            <div class="stat-item stat-warn">
+                <div style="font-size: 2em; color: #FF9800;">0</div>
+                <div>Avertissements</div>
+            </div>
+            <div class="stat-item stat-error">
+                <div style="font-size: 2em; color: #F44336;">0</div>
+                <div>Erreurs</div>
+            </div>
+        </div>
+        
+        <div class="card warning">
+            <h2>⚠️ Vulnérabilités Détectées</h2>
+            <div style="max-height: 300px; overflow-y: auto;"><div class="vuln-item">1. Windows: Ce script est conçu pour Linux</div><div class="vuln-item">2. Windows: Mode simulation activé</div><div class="vuln-item">3. Windows: Utilisez Windows Defender pour la sécurité</div><div class="vuln-item">4. Windows: Système 10 détecté</div></div>
+        </div>
+        
+        <div class="card success">
+            <h2>✅ Actions Réalisées</h2>
+            <div style="max-height: 300px; overflow-y: auto;"><div class="action-item">1. Windows: Simulation de hardening</div><div class="action-item">2. Windows: Aucune modification réelle effectuée</div><div class="action-item">3. Windows: Rapport généré avec succès</div></div>
+        </div>
+        
+        <div class="card info">
+            <h2>📝 Logs et Messages</h2>
+            <table><tr><th>Type</th><th>Message</th></tr><tr><td colspan="2">Aucun log à afficher</td></tr></table>
+        </div>
+        
+        <div class="timestamp">
+            <p>Généré le 17/01/2026 à 22:34:03</p>
+            <p>Mode: Simulation Windows</p>
+        </div>
+    </div>
+</body>
+</html>

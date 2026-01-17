@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-01-17T22:37:43.089236",
+  "hostname": "DESKTOP-KKBO7DI",
+  "system": "Windows",
+  "release": "10",
+  "python_version": "3.11.9",
+  "actions": [
+    "Mode simulation: Aucune modification r\u00e9elle",
+    "Syst\u00e8me: Windows 10",
+    "Rapport g\u00e9n\u00e9r\u00e9 avec succ\u00e8s",
+    "Windows: Simulation de s\u00e9curit\u00e9",
+    "Windows: Recommandations g\u00e9n\u00e9r\u00e9es"
+  ],
+  "warnings": [],
+  "errors": [],
+  "vulnerabilities": [
+    "Windows: Script con\u00e7u pour Linux - Mode simulation",
+    "Windows: Recommandation - Utiliser Windows Defender",
+    "Windows: V\u00e9rifier les mises \u00e0 jour r\u00e9guli\u00e8rement",
+    "Windows: Activer le firewall Windows"
+  ],
+  "summary": {
+    "total_vulnerabilities": 4,
+    "actions_taken": 5,
+    "warnings": 0,
+    "errors": 0,
+    "mode": "simulation"
+  }
+}

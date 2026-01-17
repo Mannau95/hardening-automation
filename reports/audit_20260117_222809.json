@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-01-17T22:28:09.756268",
+  "hostname": "DESKTOP-KKBO7DI",
+  "system": "Windows",
+  "release": "10",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "actions": [
+    "Windows: Simulation de hardening",
+    "Windows: Aucune modification r\u00e9elle"
+  ],
+  "warnings": [],
+  "errors": [],
+  "vulnerabilities": [
+    "Windows: Ce script est con\u00e7u pour Linux",
+    "Windows: Utilisez Windows Defender pour la s\u00e9curit\u00e9",
+    "Windows: Mode simulation activ\u00e9"
+  ],
+  "summary": {
+    "total_vulnerabilities": 3,
+    "actions_taken": 2,
+    "warnings": 0,
+    "errors": 0
+  }
+}
